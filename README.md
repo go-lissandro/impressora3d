@@ -14,6 +14,7 @@ Análise de peças que dão para imprimir em **2 a 4 horas** na Creality Ender 3
 - [`ESTRATEGIAS-DIVULGACAO-VENDA.md`](ESTRATEGIAS-DIVULGACAO-VENDA.md): estratégias de divulgação e venda em todos os canais (marketplaces, redes, WhatsApp, lojas parceiras, feiras, empresas), com calendário e plano de 30 dias.
 - [`PLANO-ARTES.md`](PLANO-ARTES.md): plano semana a semana para criar os modelos-base personalizáveis e as fotos e vídeos dos anúncios, com a rotina de cada pedido.
 - [`GIRO-SEM-ESTOQUE-PARADO.md`](GIRO-SEM-ESTOQUE-PARADO.md): como vender sem deixar produto parado: sob encomenda, prazo de fabricação em cada marketplace, estoque mínimo e regra dos 30 dias.
+- [`ACABAMENTO-LISO.md`](ACABAMENTO-LISO.md): perfil e técnicas para o PETG sair liso, sem cara de impressão 3D (camada fina, costura scarf, ironing, orientação e pós-processamento).
 - [`PERSONALIZADOS-QUE-VENDEM.md`](PERSONALIZADOS-QUE-VENDEM.md): os 10 personalizados com mais potencial de venda, o que fazer para o Natal e como deixar o anúncio chamativo.
 - [`ANALISE-MERCADO.md`](ANALISE-MERCADO.md): análise dos marketplaces, dos perfis de vendedores, dos produtos que mais saem e do calendário de vendas.
 
