@@ -117,6 +117,50 @@ Compre o próximo rolo quando o atual passar de 300 g. **Não estoque peças pro
 
 ---
 
-## 7. Modelos de montar de outros designers (licença conferida)
+## 7. Modelos de montar e enfeites de outros designers (licença conferida)
 
-_Esta seção é preenchida com a busca feita pelo Firecrawl: só entram modelos cuja página permite vender a peça impressa._
+Busca feita com o [Firecrawl](https://github.com/firecrawl/firecrawl) em 30/11/2026: 18 pesquisas, 68 modelos de Natal. **A licença de cada um foi lida na própria página do modelo.** Dos 68, **23 permitem vender a peça impressa** (21 com licença livre e 2 CC BY-ND), 44 são não comerciais (NC, Standard Digital File License, MakerWorld Exclusive) e 1 página não existe mais. Abaixo estão 20: um modelo aparece em dois sites, e tirei um que reproduz uma impressora de marca e outro com o ano de 2025 gravado.
+
+**Antes de vender:** abra o link, tire um print do campo "License" com a data e dê o crédito no anúncio nos CC BY e CC BY-SA (ex.: "Design: 3D Printy, CC BY"). Nos **CC BY-ND**, venda o modelo **sem modificar**.
+
+### De montar e quebra-cabeças
+
+| Modelo | Licença | Cores sugeridas |
+|---|---|---|
+| [Flat-Pack Christmas Tree Card, slot-together (TrueGeometry)](https://www.printables.com/model/1874122-flat-pack-christmas-tree-card-slot-together) | ✅ CC BY | Vermelho ou branco: vai dentro de um cartão e a pessoa monta |
+| [Christmas Tree Slide Together (Star Labs 3D)](https://www.printables.com/model/1519674-christmas-tree-slide-together) | ✅ CC BY | Vermelho + branco |
+| [Print-in-Place Twisty Puzzle, Christmas Tree (3D Printy)](https://www.printables.com/model/346004-print-in-place-twisty-puzzle-christmas-tree) · [no Thingiverse](https://www.thingiverse.com/thing:5733628) | ✅ CC BY | Vermelho ou transparente. Print-in-place: teste a folga em PETG |
+| [Christmas Tree Puzzle (printathreedee)](https://www.thingiverse.com/thing:6872787) | ✅ CC BY-SA | Vermelho + branco |
+| [Christmas Tree Puzzle: 24 Challenges (heroltech)](https://www.thingiverse.com/thing:7439687) | ✅ CC BY-SA | Quatro cores: vira "jogo de Natal" para a família |
+| [Easy Assemble Santa Sleigh, com acessórios (Blakesmakes3d)](https://www.printables.com/model/673141-easy-assemble-and-print-santa-sleigh-w-accessories) | ✅ CC0 | Trenó vermelho com detalhes brancos e pretos. Bom centro de mesa |
+
+### Luminosos (vela de LED)
+
+| Modelo | Licença | Cores sugeridas |
+|---|---|---|
+| [Christmas Village Houses, LED Tealight (tatutsa888)](https://www.printables.com/model/1892703-christmas-village-houses-led-tealight) | ✅ CC BY | Branco ou transparente, com a vela dentro. Vende em kit de 3 casinhas |
+| [Snowflake LED Tealight Holder](https://www.printables.com/model/1855567-snowflake-led-tealight-holder-3d-printed-christmas) | ✅ CC BY-SA | Transparente ou branco |
+| [Christmas Village Tea Light Candle Holder (Layer Forge)](https://www.printables.com/model/1879262-christmas-village-tea-light-candle-holder) | ✅ CC BY-ND (sem modificar) | Branco |
+
+### Enfeites para a árvore
+
+| Modelo | Licença | Cores sugeridas |
+|---|---|---|
+| [2 color ornaments (Carson H)](https://www.printables.com/model/676425-2-color-ornaments) | ✅ CC BY | **Vermelho + branco**, feito para duas cores |
+| [Double-Cross Christmas Ornaments (Jakub Lattenberg)](https://www.printables.com/model/1510246-double-cross-christmas-ornaments) | ✅ CC BY | Vermelho, branco ou transparente |
+| [Christmas ornament with surprise (jakublattenberg)](https://www.thingiverse.com/thing:6849692) | ✅ CC BY | Vermelho por fora |
+| [Print in place Christmas ornaments (Nick Augustus)](https://www.printables.com/model/326967-print-in-place-christmas-ornaments) | ✅ CC0 | Qualquer das quatro |
+| [Print-in-Place Pop-Up Box Ornament (Konstantin)](https://www.printables.com/model/327786-print-in-place-pop-up-box-ornament) | ✅ CC BY-SA | Vermelho ou preto, com um bilhete dentro |
+| [Collapsible / Self-Inflating Christmas Ornament (hann)](https://www.printables.com/model/1504749-print-in-place-collapsible-self-inflating-christma) | ✅ GPL v3 | Transparente. Efeito "uau" no vídeo |
+| [Christmas Spiral Snowman Ornament (Layer Forge)](https://www.printables.com/model/1879046-christmas-spiral-snowman-ornament) | ✅ CC BY-ND (sem modificar) | Branco |
+| [Nativity Scene Ornament, presépio (3d_Fabrykator)](https://www.printables.com/model/1498789-nativity-scene-ornament) | ✅ CC BY-SA | Branco ou transparente. O presépio tem bastante procura no Brasil |
+
+### Decoração e porta
+
+| Modelo | Licença | Cores sugeridas |
+|---|---|---|
+| [Fully Customizable Christmas Tree Star Topper (Code and Make)](https://www.printables.com/model/245858-fully-customizable-christmas-tree-star-topper) | ✅ CC BY | Transparente ou vermelho. Personalizável |
+| [Leaf Wreath door decoration (Naesil)](https://www.printables.com/model/1498911-leaf-wreath-door-decoration) | ✅ CC BY | Vermelho, ou branco com laço vermelho |
+| [Christmas wreath hanger for the front door (Henry)](https://www.printables.com/model/680193-christmas-wreath-hanger-for-the-front-door) | ✅ CC0 | Preto ou branco. Gancho de porta para guirlanda |
+
+**Peças print-in-place em PETG:** o PETG fecha folgas pequenas. Imprima uma unidade antes de anunciar e, se as partes grudarem, aumente o espaçamento no fatiador ou use a ventoinha a 50 %.
