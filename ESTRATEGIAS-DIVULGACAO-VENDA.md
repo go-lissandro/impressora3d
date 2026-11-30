@@ -207,6 +207,8 @@ As faixas de orçamento mínimo vêm de consultorias; confira no painel de anún
 
 ---
 
+> **Natal:** o plano detalhado da campanha, com a linha nas cores vermelho, branco, preto e transparente, está em [`ESTRATEGIA-NATAL.md`](ESTRATEGIA-NATAL.md).
+
 ## 12. Calendário dos próximos meses
 
 | Quando | Campanha | Produtos e ações |

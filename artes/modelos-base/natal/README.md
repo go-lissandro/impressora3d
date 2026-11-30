@@ -1,12 +1,17 @@
 # Modelos-base de Natal (OpenSCAD)
 
-Três modelos personalizáveis do [`PLANO-ARTES.md`](../../../PLANO-ARTES.md). Você troca o nome, aperta um botão e exporta o STL. Todos foram testados no OpenSCAD 2021.01 com várias fontes e nomes com acento: saem numa peça só, sem suporte, e cabem na mesa de 220 × 220 mm.
+Oito modelos de Natal: os três personalizáveis do [`PLANO-ARTES.md`](../../../PLANO-ARTES.md) e cinco da linha nas cores **vermelho, branco, preto e transparente** ([`ESTRATEGIA-NATAL.md`](../../../ESTRATEGIA-NATAL.md)). Você troca o nome, aperta um botão e exporta o STL. Todos foram testados no OpenSCAD 2021.01 com várias fontes e nomes com acento: saem numa peça só, sem suporte, e cabem na mesa de 220 × 220 mm.
 
 | Arquivo | O que é | Prévia |
 |---|---|---|
 | [`enfeite-natal-nomes.scad`](enfeite-natal-nomes.scad) | Enfeite com o nome da família, os nomes e o ano. Formatos: **bola**, **placa** e **estrela** | ![Enfeite](previas/enfeite-bola.png) |
 | [`chaveiro-nome.scad`](chaveiro-nome.scad) | Chaveiro com nome, de uma ou duas cores. Tem **modo lote** para encher a mesa com vários nomes | ![Chaveiros](previas/chaveiros-lote.png) |
 | [`luminaria-nome.scad`](luminaria-nome.scad) | Luminária com nome: **letras**, **base** com fenda e espaço para fita de LED, e **tampa** | ![Luminária](previas/luminaria-montada.png) |
+| [`arvore-luminosa.scad`](arvore-luminosa.scad) | Árvore em **PETG transparente** (modo vaso) sobre **base preta** com vela de LED | ![Árvore](previas/arvore-luminosa.png) |
+| [`floco-de-neve.scad`](floco-de-neve.scad) | Floco de neve: cada "semente" gera um desenho. **Kit de 6** na mesma mesa | ![Flocos](previas/flocos-kit.png) |
+| [`plaquinha-lugar.scad`](plaquinha-lugar.scad) | Plaquinha de lugar da ceia com nome e estrela, **em pé** sozinha. Modo lote | ![Plaquinha](previas/plaquinha-lugar.png) |
+| [`marcador-taca.scad`](marcador-taca.scad) | Marcador de taça com nome: argola aberta que prende na haste. Modo lote | ![Marcadores](previas/marcador-taca.png) |
+| [`arvore-encaixe.scad`](arvore-encaixe.scad) | **Árvore de montar:** duas placas com fenda que se encaixam em cruz, sem cola. Bolinhas vazadas, estrela e nome opcional no tronco | ![Árvore de encaixe](previas/arvore-encaixe.png) |
 | [`gerar-chaveiros.sh`](gerar-chaveiros.sh) | Gera um STL de chaveiro para cada nome de uma lista | |
 
 ---
@@ -72,6 +77,40 @@ Exporte **três peças**, trocando `peca` no Customizer:
 - **Peças para comprar:** fita de LED **USB 5 V** de 8 a 10 mm de largura (branco quente ou RGB com controle), cortada no comprimento do canal da tampa.
 - **Montagem:** cole a fita no canal da tampa com os LEDs para cima → passe o cabo pela abertura de trás → encaixe a tampa por baixo da base → encaixe as letras na fenda.
 - **Tempo (estimativa):** letras de 1 a 2 horas, base de 1,5 a 3 horas (V3 KE), conforme o tamanho do nome. Confira no fatiador.
+
+### Árvore luminosa
+
+| Peça | Cor | Como imprimir |
+|---|---|---|
+| `arvore` | **Transparente** | **Modo vaso** (spiral vase) com **0 camadas de fundo**, para ficar aberta embaixo. Largura de linha 0,6 mm, bico 240–245 °C, ventoinha 30 %. Cerca de 16 g |
+| `base` | **Preta** (ou vermelha) | Deitada, sem suporte, 15 % de preenchimento. Cerca de 40 g |
+
+- **Vela de LED a pilha** do tipo tealight (cerca de 38 mm de diâmetro). Ela entra no rebaixo da base, e o furo de baixo serve para empurrar o botão.
+- A árvore encaixa no sulco da base. Mude `altura`, `pontas`, `dobra` e `torcao` para criar variações (alta e fina, baixa e larga).
+
+### Árvore de encaixe (de montar)
+
+- As **duas placas** saem lado a lado na mesa (cerca de 203 × 153 mm), deitadas e sem suporte. Cerca de 37 g no total.
+- **Montagem:** encaixe a placa com a fenda embaixo por cima da placa com a fenda em cima, em cruz. Testei a montagem no OpenSCAD: as placas não se sobrepõem.
+- **Cores:** uma placa de cada cor fica bonita: **vermelho + branco** ou **preto + transparente**. Vende como "kit para montar", bom para presente de criança e para mesa de escritório.
+- `texto` coloca um nome em relevo no tronco (troque a cor na camada de 3 mm para destacar). Se o encaixe ficar duro, aumente `folga` de 0,3 para 0,4.
+
+### Floco de neve
+
+- Troque `semente` para um desenho novo. Ligue `kit` para 6 flocos diferentes de uma vez (216 × 133 mm).
+- **Transparente** brilha com as luzes da árvore; **branco** fica clássico. Cerca de 3 g cada.
+- Braços com no mínimo 2,4 mm de largura para não quebrar.
+
+### Plaquinha de lugar
+
+- **Duas cores:** placa **vermelha** até 3 mm e **branco** a partir daí (nome, estrela e o alto do pé, que fica como neve).
+- **Fica em pé** apoiada na faixa de baixo, com o pé virado para a frente.
+- A estrela fica em cima do nome, presa por uma haste escondida atrás das letras. Lote de 6 nomes em 2 colunas (159 × 145 mm). Cerca de 12 a 18 g.
+
+### Marcador de taça
+
+- **Vermelho com nome branco** ou **transparente com nome vermelho**, troca na camada de 2,4 mm.
+- **Meça a haste das taças** do cliente (normalmente de 6 a 9 mm) e ajuste `diametro_haste`. Imprima um e teste antes do lote. Cerca de 2 g cada.
 
 ---
 
