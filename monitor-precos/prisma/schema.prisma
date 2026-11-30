@@ -1,0 +1,88 @@
+// Schema do monitor de preços de filamento.
+// Versão original, sem as melhorias listadas em ../README.md ("Pontos em aberto").
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql" // String[] e @db.Decimal exigem Postgres
+  url      = env("DATABASE_URL")
+}
+
+model Product {
+  id               String    @id @default(cuid())
+  slug             String    @unique
+  name             String
+  material         String
+  weightGrams      Int?
+  targetPricePerKg Decimal?  @db.Decimal(10,2)
+  targetPrice      Decimal?  @db.Decimal(10,2)
+  mustContain      String[]
+  mustNotContain   String[]
+  listings         Listing[]
+  updatedAt        DateTime  @updatedAt
+}
+
+model Listing {
+  id                  String     @id @default(cuid())
+  productId           String
+  product             Product    @relation(fields: [productId], references: [id])
+  store               String
+  url                 String     @unique
+  active              Boolean    @default(true)
+  preferLlm           Boolean    @default(false)
+  consecutiveFailures Int        @default(0)
+  consecutiveBlocked  Int        @default(0)
+  lastCheckedAt       DateTime?
+  snapshots           PriceSnapshot[]
+  alerts              Alert[]
+}
+
+model PriceSnapshot {
+  id         String   @id @default(cuid())
+  listingId  String
+  listing    Listing  @relation(fields: [listingId], references: [id])
+  status     String   // ok | title_mismatch | suspicious | blocked | error | skipped_budget
+  method     String?  // jsonld | meta | regex | llm
+  confidence String?  // high | low
+  title      String?
+  price      Decimal? @db.Decimal(10,2)
+  pixPrice   Decimal? @db.Decimal(10,2)
+  shipping   Decimal? @db.Decimal(10,2)
+  inStock    Boolean?
+  pricePerKg Decimal? @db.Decimal(10,2)
+  error      String?
+  checkedAt  DateTime @default(now())
+  @@index([listingId, checkedAt])
+}
+
+model Alert {
+  id        String   @id @default(cuid())
+  listingId String
+  listing   Listing  @relation(fields: [listingId], references: [id])
+  type      String   // BELOW_TARGET | DROP | ALL_TIME_LOW | BACK_IN_STOCK
+  price     Decimal  @db.Decimal(10,2)
+  sentAt    DateTime @default(now())
+  @@index([listingId, type, sentAt])
+}
+
+model CreditLedger {
+  id        String   @id @default(cuid())
+  credits   Int
+  kind      String   // scrape | scrape_json | search
+  listingId String?
+  createdAt DateTime @default(now())
+  @@index([createdAt])
+}
+
+model Run {
+  id           String    @id @default(cuid())
+  startedAt    DateTime  @default(now())
+  finishedAt   DateTime?
+  ok           Int       @default(0)
+  failed       Int       @default(0)
+  creditsSpent Int       @default(0)
+  alertsSent   Int       @default(0)
+  budgetWarned Boolean   @default(false)
+}
