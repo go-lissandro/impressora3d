@@ -6,6 +6,10 @@ Valores iniciais para o **PETG Masterprint 1,75 mm** nas suas duas impressoras: 
 
 ---
 
+> **Para peças-vitrine com acabamento liso, sem cara de impressão 3D**, use também o [`ACABAMENTO-LISO.md`](ACABAMENTO-LISO.md).
+
+---
+
 ## 1. Perfil de filamento (o mesmo nas duas impressoras)
 
 Crie um filamento novo a partir do "Generic PETG" e chame de **PETG Masterprint**.

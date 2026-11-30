@@ -9,9 +9,13 @@ Análise de peças que dão para imprimir em **2 a 4 horas** na Creality Ender 3
 - [`MODELOS-UTILIDADES.md`](MODELOS-UTILIDADES.md): modelos 3D de caixas organizadoras e utilidades domésticas, com a licença de cada um (pode vender ou não).
 - [`LINKS-STL.md`](LINKS-STL.md): links de STL para os 100 produtos, com a licença conferida na página de cada modelo, e geradores online para os personalizados.
 - [`CONFIG-PETG-FATIADOR.md`](CONFIG-PETG-FATIADOR.md): perfil completo do PETG Masterprint no fatiador (temperaturas, retração, velocidades) para a S1 Pro e a V3 KE, com a ordem das calibrações.
+- [`site/`](site/): site institucional de uma página com personalizador ao vivo (o visitante digita o nome e vê a peça), catálogo de 9 modelos e pedido pelo WhatsApp.
+- [`artes/modelos-base/natal/`](artes/modelos-base/natal/): modelos-base de Natal no OpenSCAD (enfeite com nomes, chaveiro com nome e luminária com nome), prontos para trocar o nome e exportar o STL.
+- [`ESTRATEGIA-NATAL.md`](ESTRATEGIA-NATAL.md): campanha de Natal só com PETG vermelho, branco, preto e transparente: linha de produtos, kits, preços, produção por cor, cronograma até o Réveillon e modelos de montar com licença conferida.
 - [`ESTRATEGIAS-DIVULGACAO-VENDA.md`](ESTRATEGIAS-DIVULGACAO-VENDA.md): estratégias de divulgação e venda em todos os canais (marketplaces, redes, WhatsApp, lojas parceiras, feiras, empresas), com calendário e plano de 30 dias.
 - [`PLANO-ARTES.md`](PLANO-ARTES.md): plano semana a semana para criar os modelos-base personalizáveis e as fotos e vídeos dos anúncios, com a rotina de cada pedido.
 - [`GIRO-SEM-ESTOQUE-PARADO.md`](GIRO-SEM-ESTOQUE-PARADO.md): como vender sem deixar produto parado: sob encomenda, prazo de fabricação em cada marketplace, estoque mínimo e regra dos 30 dias.
+- [`ACABAMENTO-LISO.md`](ACABAMENTO-LISO.md): perfil e técnicas para o PETG sair liso, sem cara de impressão 3D (camada fina, costura scarf, ironing, orientação e pós-processamento).
 - [`PERSONALIZADOS-QUE-VENDEM.md`](PERSONALIZADOS-QUE-VENDEM.md): os 10 personalizados com mais potencial de venda, o que fazer para o Natal e como deixar o anúncio chamativo.
 - [`ANALISE-MERCADO.md`](ANALISE-MERCADO.md): análise dos marketplaces, dos perfis de vendedores, dos produtos que mais saem e do calendário de vendas.
 

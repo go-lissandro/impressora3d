@@ -8,6 +8,8 @@ Ligação com os outros guias: os produtos vêm de [`PERSONALIZADOS-QUE-VENDEM.m
 
 ## 1. Ideia central: modelo-base + só trocar o texto
 
+> **Os modelos-base de Natal já estão prontos** em [`artes/modelos-base/natal/`](artes/modelos-base/natal/): enfeite com os nomes da família, chaveiro com nome (com modo lote) e luminária com nome (letras, base para LED e tampa), no OpenSCAD.
+
 Para cada produto personalizado, você faz **uma vez** um modelo-base. A cada pedido, troca só o nome, exporta e imprime. Meta: **menos de 10 minutos de arte por pedido**.
 
 | Ferramenta | Para quê | Custo |
