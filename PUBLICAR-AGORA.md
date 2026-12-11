@@ -15,7 +15,7 @@ Sem foto não dá para publicar, e **foto real vende mais que imagem de computad
 | **V3 KE** | Letras e base da luminária com nome · placa QR Code · 6 marcadores de taça · 3 plaquinhas pet |
 | **S1 Pro** | 3 a 5 chaveiros com nome (duas cores) · topo de bolo "Lucas 7" · topo de bolo de casamento · 3 plaquinhas de lugar |
 
-Os modelos de luminária, chaveiro, marcador de taça e plaquinha de lugar estão em [`artes/modelos-base/natal/`](artes/modelos-base/natal/) (troque a estrela por um coração ou tire o enfeite de Natal para vender o ano todo). O topo de bolo, a plaquinha pet e o QR Code saem no Tinkercad e no printer.tools ([`PERSONALIZADOS-QUE-VENDEM.md`](PERSONALIZADOS-QUE-VENDEM.md)).
+**Os STLs das amostras já estão prontos** em [`artes/amostras/`](artes/amostras/), com a fila de cada impressora e as alturas de troca de cor. Os modelos para os pedidos estão em [`artes/modelos-base/natal/`](artes/modelos-base/natal/) (luminária, chaveiro, marcador de taça, plaquinha de lugar) e [`artes/modelos-base/ano-todo/`](artes/modelos-base/ano-todo/) (topo de bolo, plaquinha pet, placa QR Code).
 
 **Fotos de cada anúncio (mínimo 5):** 1) fundo branco, produto inteiro; 2) em uso; 3) na mão (mostra o tamanho); 4) close no nome; 5) cartela de cores. Luminária: foto e vídeo **acesa, no escuro**.
 
@@ -331,7 +331,7 @@ COMO PERSONALIZAR
 
 CARACTERÍSTICAS
 - Material: PETG (resiste a água e a mordida leve, não enferruja)
-- Tamanho aprox.: 3,5 cm
+- Tamanho aprox.: 5 x 2,8 cm
 - Texto em relevo, não apaga com o tempo
 - Leve: não pesa no pescoço do pet
 
@@ -371,7 +371,7 @@ COMO PERSONALIZAR
 
 CARACTERÍSTICAS
 - Material: PETG (não quebra se cair do balcão)
-- Tamanho aprox.: 10 x 14 cm, QR com 7 cm
+- Tamanho aprox.: 10 x 14 cm, QR com 6,5 cm
 - Fica em pé sozinha
 
 PRAZO

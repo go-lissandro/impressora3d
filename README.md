@@ -11,6 +11,8 @@ Análise de peças que dão para imprimir em **2 a 4 horas** na Creality Ender 3
 - [`LINKS-STL.md`](LINKS-STL.md): links de STL para os 100 produtos, com a licença conferida na página de cada modelo, e geradores online para os personalizados.
 - [`CONFIG-PETG-FATIADOR.md`](CONFIG-PETG-FATIADOR.md): perfil completo do PETG Masterprint no fatiador (temperaturas, retração, velocidades) para a S1 Pro e a V3 KE, com a ordem das calibrações.
 - [`site/`](site/): site institucional de uma página com personalizador ao vivo (o visitante digita o nome e vê a peça), catálogo de 9 modelos e pedido pelo WhatsApp.
+- [`artes/amostras/`](artes/amostras/): STLs prontos das amostras de foto dos 8 anúncios, com a fila de cada impressora.
+- [`artes/modelos-base/ano-todo/`](artes/modelos-base/ano-todo/): topo de bolo, plaquinha pet e placa QR Code no OpenSCAD.
 - [`artes/modelos-base/natal/`](artes/modelos-base/natal/): modelos-base de Natal no OpenSCAD (enfeite com nomes, chaveiro com nome e luminária com nome), prontos para trocar o nome e exportar o STL.
 - [`ESTRATEGIA-NATAL.md`](ESTRATEGIA-NATAL.md): campanha de Natal só com PETG vermelho, branco, preto e transparente: linha de produtos, kits, preços, produção por cor, cronograma até o Réveillon e modelos de montar com licença conferida.
 - [`ESTRATEGIAS-DIVULGACAO-VENDA.md`](ESTRATEGIAS-DIVULGACAO-VENDA.md): estratégias de divulgação e venda em todos os canais (marketplaces, redes, WhatsApp, lojas parceiras, feiras, empresas), com calendário e plano de 30 dias.
