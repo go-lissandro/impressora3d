@@ -17,6 +17,7 @@ Análise de peças que dão para imprimir em **2 a 4 horas** na Creality Ender 3
 - [`GIRO-SEM-ESTOQUE-PARADO.md`](GIRO-SEM-ESTOQUE-PARADO.md): como vender sem deixar produto parado: sob encomenda, prazo de fabricação em cada marketplace, estoque mínimo e regra dos 30 dias.
 - [`ACABAMENTO-LISO.md`](ACABAMENTO-LISO.md): perfil e técnicas para o PETG sair liso, sem cara de impressão 3D (camada fina, costura scarf, ironing, orientação e pós-processamento).
 - [`PERSONALIZADOS-QUE-VENDEM.md`](PERSONALIZADOS-QUE-VENDEM.md): os 10 personalizados com mais potencial de venda, o que fazer para o Natal e como deixar o anúncio chamativo.
+- [`monitor-precos/`](monitor-precos/): contexto e modelo de dados (Prisma) do monitor de preços de filamento, que avisa quando o rolo fica abaixo do preço-alvo.
 - [`ANALISE-MERCADO.md`](ANALISE-MERCADO.md): análise dos marketplaces, dos perfis de vendedores, dos produtos que mais saem e do calendário de vendas.
 
 > ⚠️ **O Elo7 encerrou as operações em 11/05/2026.** Os produtos personalizados agora vão para TikTok Shop, Shopee e Instagram/WhatsApp.
