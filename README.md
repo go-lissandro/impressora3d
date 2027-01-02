@@ -214,3 +214,11 @@ Escolha **5 a 8 produtos** para testar durante 30 dias. Esta é a ordem que eu r
 | 2 | Publicar os 8 anúncios em 2 canais (sugestão: Shopee + Mercado Livre) e abrir o TikTok Shop |
 | 3 | Ajustar preço e título pelas visitas e conversões; divulgar no Instagram e no TikTok (vídeo da impressora imprimindo vende muito) |
 | 4 | Cortar os 3 produtos piores e criar variações (cores e tamanhos) dos 3 melhores |
+
+## Autor
+
+Projeto de **Lissandro Miranda Rocha**, desenvolvedor full stack em Belo Horizonte.
+
+- Página do projeto: [Oficina do Nome 3D — Lissandro Miranda Rocha](https://go-lissandro.github.io/projetos/oficina-do-nome-3d/)
+- Portfólio: [Lissandro Miranda Rocha](https://go-lissandro.github.io/)
+- LinkedIn: [lissandro-miranda-rocha](https://www.linkedin.com/in/lissandro-miranda-rocha)
